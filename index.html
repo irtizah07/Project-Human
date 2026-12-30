@@ -38,7 +38,7 @@ nav{height:76px;display:flex;align-items:center;justify-content:space-between;bo
 <div class="kicker">A creative quality skill for AI</div>
 <h1>MAKE IT<br>FEEL MORE<br><span>HUMAN.</span></h1>
 <p class="hero-copy">AI can be correct and still feel generic. HUMAN helps bring intention, specificity and character into creative work — without trading away accuracy or function.</p>
-<div class="hero-actions"><a class="button" href="#playground">Try the prompt builder ↘</a><a class="button secondary" href="https://github.com/irtizah07/Project-Human">Explore the skill ↗</a></div>
+<div class="hero-actions"><a class="button" href="#activation">View activation prompt ↘</a><a class="button secondary" href="https://github.com/irtizah07/Project-Human">Explore the skill ↗</a></div>
 </div>
 <div class="hero-art"><img src="logo.svg" alt="Project HUMAN balance symbol representing human creativity and AI capability"><div class="hero-stamp">Creative quality framework<b>v1.0 · Open skill</b></div></div>
 </header>
@@ -117,19 +117,9 @@ Understand the goal and audience first. Preserve all required facts and function
 <footer><span>PROJECT HUMAN · IMPERFECTION, WITH INTENTION.</span><span><a href="https://github.com/irtizah07/Project-Human/blob/main/SKILL.md">Skill</a> · <a href="https://github.com/irtizah07/Project-Human/blob/main/docs/evaluation.md">Evaluation</a> · <a href="https://github.com/irtizah07/Project-Human/blob/main/LICENSE">MIT License</a></span></footer>
 </div>
 <script>
-const task=document.getElementById('task'),mode=document.getElementById('mode'),intensity=document.getElementById('intensity'),intensityValue=document.getElementById('intensityValue'),output=document.getElementById('promptOutput'),status=document.getElementById('buildStatus');
-const levels=['Precision: no intentional stylistic irregularity.','Subtle: small variations, barely noticeable.','Balanced: clear character while remaining controlled.','Expressive: stronger variation where the medium benefits from it.'];
-intensity.addEventListener('input',()=>{intensityValue.textContent=intensity.value;});
-document.getElementById('buildPrompt').addEventListener('click',()=>{
-const brief=task.value.trim()||'[Describe your task, audience and desired result here.]';
-output.textContent='Use Project HUMAN in '+mode.value+' mode, intensity '+intensity.value+'.\n'+levels[Number(intensity.value)]+'\n\nTASK:\n'+brief+'\n\nWORKING RULES:\nUnderstand the goal, audience and medium first. Preserve all supplied facts, names, numbers, requirements and functional constraints. Select only the relevant HUMAN guidance. Make specific, considered creative choices; avoid generic polish and decoration without purpose. Do not introduce deliberate errors, invent lived experience, misrepresent authorship, or sacrifice accuracy, safety, accessibility or usability. Review the result for task completion, correctness, naturalness, coherence and honesty before delivering it.';
-status.textContent='Prompt updated';
-});
-document.getElementById('copyPrompt').addEventListener('click',async()=>{
-try{await navigator.clipboard.writeText(output.textContent);status.textContent='Copied to clipboard ✓';}catch(e){status.textContent='Select and copy the prompt text';}
-});
 document.querySelectorAll('.copyCode').forEach(btn=>btn.addEventListener('click',async()=>{
-try{await navigator.clipboard.writeText('git clone https://github.com/irtizah07/Project-Human.git');btn.textContent='Copied ✓';}catch(e){btn.textContent='Select command';}
+try{await navigator.clipboard.writeText('git clone https://github.com/irtizah07/Project-Human.git');btn.textContent='Copied ✓';}
+catch(e){btn.textContent='Copy unavailable';}
 }));
 </script>
 </body>
