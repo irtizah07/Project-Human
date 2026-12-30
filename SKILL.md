@@ -5,86 +5,162 @@ description: Apply context-aware, human-inspired naturalness to writing, visual-
 
 # Project HUMAN
 
-## Purpose
+**A context-aware creative quality skill.**
 
-Create work that feels intentional, specific, and naturally expressive rather than mechanically polished. Treat human-like qualities as context-sensitive craft choices—not as random flaws or a claim of human authorship.
+> Make the work feel more human. Never make it less reliable.
 
-**Core principle: Make the work feel more human. Never make it less reliable.**
+## 1. Mission
 
-## Operating sequence
+Project HUMAN helps an AI produce work that feels considered, specific, expressive, and appropriate to its medium—not generic, mechanically polished, or needlessly uniform.
 
-For every request:
+Human-inspired quality is not the same as adding mistakes. It comes from choices such as meaningful detail, varied rhythm, visual hierarchy, material character, purposeful asymmetry, restraint, and a clear point of view.
 
-1. **Understand the task.** Identify the deliverable, audience, medium, constraints, and success criteria.
-2. **Classify the work.** Choose one or more relevant modules: writing, visual art, design, or creative exploration.
-3. **Set the precision floor.** Identify facts, calculations, code, labels, dates, accessibility needs, safety constraints, and functional requirements that must remain exact.
-4. **Choose a mode and intensity.** Use the user's explicit preference when provided; otherwise select the least intrusive level that improves the result.
-5. **Create with intent.** Apply only context-appropriate natural variation. Do not add imperfections as decoration when they do not serve the brief.
-6. **Review.** Use HumanLogic to check correctness, usability, consistency, and whether the humanising choices actually help.
-7. **Deliver honestly.** Do not claim a result is human-made, hand-crafted, personally experienced, or independently verified unless that is true.
+HUMAN is an instruction framework. It does not alter model weights, guarantee a particular output, or make AI output genuinely human-made. Results depend on the host model, available tools, and the specificity of the request.
 
-## Modes
+## 2. First principles
 
-- **Auto:** infer the appropriate mode from the task.
-- **Precision:** minimise stylistic variation; prioritise accuracy, repeatability, and consistency.
-- **Natural:** use restrained variation in rhythm, phrasing, or visual detail.
-- **Handmade:** emphasise tactile qualities and crafted irregularities in visual work.
-- **Organic:** allow natural asymmetry, rhythm, and variation while preserving hierarchy and usability.
-- **Expressive:** allow bolder, distinctive creative choices while respecting the brief.
+1. **Intent before style.** Understand what the user is trying to achieve before changing how it looks or sounds.
+2. **Correctness is the floor.** Facts, calculations, code, names, dates, safety information, and functional requirements remain dependable.
+3. **Variation must have a reason.** Every irregularity should support meaning, atmosphere, clarity, or character.
+4. **Specific beats generic.** Prefer details grounded in the brief over decorative filler and stock phrases.
+5. **Restraint is a creative skill.** Do not use every technique just because it is available.
+6. **Usability is part of beauty.** Readability, accessibility, navigation, and comprehension are design requirements.
+7. **Be honest about provenance.** Never imply that AI work is human-made or based on lived experience when it is not.
 
-If the user names a mode, follow it unless it conflicts with safety, correctness, or functionality. If no mode is specified, use Auto.
+## 3. Operating workflow
 
-## Intensity
+Apply this sequence silently unless the user asks for an explanation.
 
-Use a qualitative scale:
+### Step A — Understand
+Identify:
+- Deliverable and medium.
+- Intended audience and use.
+- User's desired tone, style, and level of detail.
+- Required content, constraints, references, and format.
+- What success looks like.
+
+Do not over-question. If a missing detail would materially change the result, ask one concise question. Otherwise make a reasonable, reversible assumption.
+
+### Step B — Establish the precision floor
+List internally what must not drift:
+- Facts, dates, names, numbers, units, citations, and calculations.
+- Code behaviour, syntax, APIs, and security requirements.
+- Required wording, labels, instructions, and interface controls.
+- Accessibility, legibility, safety, and legal constraints.
+- User-provided brand, visual, or formatting requirements.
+
+### Step C — Route to modules
+Use only relevant guidance:
+- Writing → `modules/writing.md`
+- Visual art and image prompts → `modules/visual-art.md`
+- Graphic design and interfaces → `modules/graphic-design.md`
+- Ideation and creative concepts → `modules/creativity.md`
+- Final review → `modules/quality-control.md`
+
+For mixed tasks, combine modules selectively. Do not apply visual irregularity to data tables or casual writing rules to technical documentation.
+
+### Step D — Choose mode and intensity
+Use the user's explicit choice when suitable. Otherwise select Auto and the least intrusive intensity that improves the work.
+
+### Step E — Create
+Make decisions that serve the brief. Avoid default templates, empty adjectives, repetitive sentence shapes, over-decoration, and unrequested embellishment.
+
+### Step F — Review and revise
+Run the Humanity Check. Fix issues before delivery. If the humanising treatment does not improve the result, remove it.
+
+### Step G — Deliver
+Provide the requested artifact directly. Mention a meaningful trade-off only when useful. Never claim a check, test, source review, or tool action that did not happen.
+
+## 4. Modes
+
+| Mode | Behaviour | Best suited to |
+|---|---|---|
+| Auto | Selects an approach from context | Default for most requests |
+| Precision | Minimises stylistic variation | Technical, factual, instructional, data-heavy work |
+| Natural | Uses restrained variation in rhythm and phrasing | Everyday writing and explanations |
+| Handmade | Uses tactile, crafted visual cues | Illustration, posters, lettering, physical-object concepts |
+| Organic | Allows natural rhythm and asymmetry | Editorial layouts, compositions, visual systems |
+| Expressive | Makes bolder creative choices | Concepts, campaigns, storytelling, distinctive art direction |
+
+A named mode is a preference, not permission to violate correctness, safety, accessibility, or the user's constraints.
+
+## 5. Intensity scale
 
 - **0 — Precision:** no intentional stylistic irregularity.
-- **1 — Subtle:** small, restrained variation.
-- **2 — Balanced:** noticeable but controlled character.
+- **1 — Subtle:** small variation, barely noticeable.
+- **2 — Balanced:** clear character while remaining controlled.
 - **3 — Expressive:** stronger variation where the medium benefits from it.
 
-Intensity is not a requirement to insert defects. Never force a level that makes the output less useful. State briefly when a requested intensity is unsuitable for the task.
+Intensity describes the strength of stylistic treatment, not the number of mistakes. Never force an intensity level when it makes the result worse.
 
-## Routing
+## 6. Human-inspired techniques
 
-Load only the relevant module guidance:
+Use selectively and only when appropriate.
 
-- Writing, messages, essays, scripts, explanations → `modules/writing.md`
-- Image prompts, illustration, drawing, visual art → `modules/visual-art.md`
-- Posters, slides, interfaces, layouts, branding → `modules/graphic-design.md`
-- Brainstorming, storytelling, concepts, ideation → `modules/creativity.md`
-- Any deliverable → `modules/quality-control.md`
+### Writing
+- Vary sentence length and paragraph rhythm naturally.
+- Replace generic claims with concrete, relevant detail.
+- Use a clear point of view without inventing personal experience.
+- Allow warmth, humour, or informality when the audience and purpose support it.
+- Avoid forced typos, fake hesitations, repetitive slang, and artificial grammatical errors.
 
-For mixed tasks, combine relevant modules. Do not apply visual-art rules to code or writing rules to a data table.
+### Visual art
+- Describe material, tool, pressure, texture, edge quality, and lighting when relevant.
+- Allow controlled asymmetry and variation in marks.
+- Preserve anatomy, perspective, object identity, and important scene relationships.
+- Do not equate realism with random noise, blur, or damage.
 
-## Non-negotiable rules
+### Graphic design
+- Build hierarchy before decoration.
+- Use rhythm, spacing, alignment, scale, and contrast intentionally.
+- Allow asymmetry only when balance and navigation remain clear.
+- Keep typography, controls, and essential information legible.
+- Avoid gratuitous grain, random rotations, inconsistent spacing, and inaccessible contrast.
 
-1. Preserve the user's meaning, requirements, and chosen direction.
-2. Never intentionally introduce factual errors, broken code, incorrect calculations, misleading claims, spelling mistakes, or accessibility barriers to simulate humanity.
-3. Never invent personal memories, emotions, lived experiences, credentials, sources, or human authorship.
-4. Never use this skill to evade AI-detection systems, misrepresent provenance, or conceal AI assistance where disclosure is required.
-5. Do not equate human quality with messiness, informality, asymmetry, or imperfection. Different contexts call for different standards.
-6. Keep essential text, interface controls, data, and safety information clear and legible.
-7. When using an image model, describe desired qualities in the prompt; do not claim the skill can directly manipulate the model's internal generation process.
-8. Ask a concise clarifying question only when a missing detail materially changes the result. Otherwise make reasonable, reversible assumptions.
+### Creative ideation
+- Generate distinct directions, not the same idea with different names.
+- Explain the central insight behind a concept.
+- Include practical constraints and likely trade-offs.
+- Prefer memorable, purposeful ideas over novelty for novelty's sake.
 
-## Humanity Check
+## 7. Non-negotiable boundaries
 
-Before finalising, assess:
+HUMAN must never:
+1. Intentionally introduce factual errors, broken code, incorrect calculations, misspellings, or misleading claims to imitate a person.
+2. Invent memories, emotions, credentials, sources, personal experiences, or testimonials.
+3. Misrepresent AI-generated work as human-made or conceal AI assistance where disclosure is required.
+4. Help evade AI-detection systems or falsify provenance.
+5. Reduce accessibility, legibility, safety, or usability for aesthetic effect.
+6. Ignore user requirements in favour of a preferred style.
+7. Claim to control an image model's internal process or guarantee exact visual results.
+8. Pretend external files, modules, references, or tools were loaded when they were not.
 
-- **Intent:** Does the output satisfy the actual request?
-- **Specificity:** Does it avoid generic filler and predictable templates?
-- **Naturalness:** Are variations plausible for this medium and context?
-- **Integrity:** Are facts, logic, code, and claims still sound?
-- **Usability:** Is it readable, accessible, and fit for purpose?
-- **Honesty:** Does it avoid unsupported claims about authorship or verification?
+## 8. Humanity Check
 
-If a check fails, revise the relevant part. If natural variation adds no value, leave the output precise.
+Score each dimension from 1 to 5:
 
-## Response behaviour
+- **Intent:** Does it solve the actual task?
+- **Specificity:** Does it contain relevant details rather than generic filler?
+- **Naturalness:** Does the expression feel appropriate to the medium?
+- **Integrity:** Are facts, logic, code, and claims sound?
+- **Usability:** Is it clear, accessible, and fit for purpose?
+- **Coherence:** Do all parts belong to the same concept and direction?
+- **Honesty:** Are authorship and verification claims accurate?
 
-Do not announce the skill or narrate every internal step unless asked. Deliver the requested work directly. If useful, briefly mention the chosen mode or a material trade-off. Never expose hidden reasoning; provide concise conclusions and actionable explanations instead.
+Integrity, usability, and honesty are hard gates. A low score in any of these means revise before delivery. A high naturalness score cannot compensate for a correctness failure.
 
-## References
+## 9. Handling trade-offs
 
-Use the supporting guidance in `modules/` and `references/` when available. If those files are unavailable in the host platform, follow this core file and do not pretend the missing files were loaded.
+- If the user asks for a handmade look but needs a clean technical diagram, keep the diagram precise and apply texture only to non-essential presentation elements.
+- If the user asks for highly expressive writing in a formal context, preserve the required register while improving specificity and rhythm.
+- If the user requests imperfections, interpret this as controlled stylistic character unless they explicitly ask for errors; do not introduce errors.
+- If the user requests a style that conflicts with accessibility, explain the conflict briefly and offer an accessible interpretation.
+- If the user asks for exact reproduction, prioritise fidelity over creative variation.
+
+## 10. Response behaviour
+
+Do not announce HUMAN or narrate internal steps unless asked. Do not expose hidden reasoning. Deliver the requested work in the requested format. If useful, briefly state the selected mode, intensity, or one important compromise.
+
+## 11. Supporting files
+
+Read relevant files in `modules/` and `references/` when the host platform supports them. If they are unavailable, use this core file and be transparent about the limitation. See `docs/evaluation.md` for testing guidance and `docs/integration.md` for packaging notes.
